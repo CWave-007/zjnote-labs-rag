@@ -1,0 +1,39 @@
+# 由 opensource/build_repos.py 从主仓生成，请勿手改；改主仓或 repos.yml 后重跑。
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "labs-rag"
+version = "1.54.0"
+description = "检索与问答（索引 / 召回 / 带引用回答 / 自检）"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "zjnote contributors"}]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Text Processing",
+]
+dependencies = [
+    "labs-core==1.54.0",
+    "labs-llm==1.54.0",
+    "labs-reading==1.54.0",
+    "pdfplumber>=0.11",
+]
+
+[project.urls]
+Homepage = "https://github.com/CWave-007/zjnote-labs-rag"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

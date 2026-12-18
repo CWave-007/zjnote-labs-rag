@@ -1,0 +1,14 @@
+labs-rag 1.54.0
+
+本仓许可：**MIT**（Copyright (c) 2026 zjnote contributors）。
+
+运行时第三方依赖（各自许可由其项目提供，本仓不内联其代码）：
+
+  - pdfplumber>=0.11
+
+内置副本（逐字节复制，仅改变位置，未改写逻辑）：
+
+  - zjnote/qa/resource.py → _compat/resource.py
+
+许可边界：本仓为 MIT；PyMuPDF（AGPL）不在本仓依赖内、不随本仓分发；若与 zjnote 阅读器/离线包组合使用，组合物按 AGPL-3.0-or-later 履行义务。
+PDFium 由 pypdfium2 提供（Apache-2.0 / BSD-3-Clause），本仓只依赖不内联。

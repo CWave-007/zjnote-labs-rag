@@ -1,0 +1,104 @@
+{
+ "note": "由 opensource/build_repos.py 从主仓生成，请勿手改；改主仓或 repos.yml 后重跑。",
+ "schema_version": 2,
+ "sha_semantics": "dst_sha256 = 子仓产物哈希（唯一权威，消费方按它复算）；src_sha256 = 主仓源文件当次内容哈希（仅 source/data/vendored）；sha256 为 dst_sha256 的兼容别名（旧消费方仍可读）。",
+ "repo": "labs-rag",
+ "package": "labs_rag",
+ "version": "1.54.0",
+ "source_commit": "26403b5f3e57172ad99125b43109e73fab1b7ef5",
+ "source_dirty": false,
+ "deps": [
+  "core",
+  "llm",
+  "reading"
+ ],
+ "actual_deps": [
+  "core",
+  "llm",
+  "reading"
+ ],
+ "allow_upward": [],
+ "patches": [],
+ "files": [
+  {
+   "dst": "src/labs_rag/__init__.py",
+   "kind": "generated",
+   "dst_sha256": "bfa8458c2cbef02c1a80bf378354c6853f1429a1899f853b421899f7703a078a",
+   "sha256": "bfa8458c2cbef02c1a80bf378354c6853f1429a1899f853b421899f7703a078a"
+  },
+  {
+   "dst": "src/labs_rag/__main__.py",
+   "kind": "generated",
+   "dst_sha256": "0bb3403a6638b529212a903cc6f240386fa73cb3f6fa4e8b8afefd4ac54070c0",
+   "sha256": "0bb3403a6638b529212a903cc6f240386fa73cb3f6fa4e8b8afefd4ac54070c0"
+  },
+  {
+   "dst": "src/labs_rag/_compat/__init__.py",
+   "kind": "generated",
+   "dst_sha256": "da83481a05f47fb2fb081b498f8f1eb2cfde8a4315ac8aefb240cb155820eea9",
+   "sha256": "da83481a05f47fb2fb081b498f8f1eb2cfde8a4315ac8aefb240cb155820eea9"
+  },
+  {
+   "dst": "src/labs_rag/_compat/resource.py",
+   "kind": "vendored",
+   "src": "zjnote/qa/resource.py",
+   "src_sha256": "b33edc6a7126afc21350bc7c13abf7d1171a78435a857b377e7487b16d64e4c4",
+   "dst_sha256": "b33edc6a7126afc21350bc7c13abf7d1171a78435a857b377e7487b16d64e4c4",
+   "sha256": "b33edc6a7126afc21350bc7c13abf7d1171a78435a857b377e7487b16d64e4c4"
+  },
+  {
+   "dst": "src/labs_rag/answer.py",
+   "kind": "source",
+   "src": "zjnote/rag/answer.py",
+   "src_sha256": "0c9caa939958d4b5e55534b40df4530b969ea5d30b47e60451257a1f9064492d",
+   "dst_sha256": "8786c22b830ca246fe0ac54d2f2526b3966e5dba3fd1873e8422a6be6c147f75",
+   "sha256": "8786c22b830ca246fe0ac54d2f2526b3966e5dba3fd1873e8422a6be6c147f75",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_rag/history.py",
+   "kind": "source",
+   "src": "zjnote/rag/history.py",
+   "src_sha256": "f296be55967bb2279150b998ac77b33139c0a76dc007e85127ee3b67f7186229",
+   "dst_sha256": "939a37bac20921e54fc59a08e74731e9dc24cc70ffbe507611e3d1744c0be4d5",
+   "sha256": "939a37bac20921e54fc59a08e74731e9dc24cc70ffbe507611e3d1744c0be4d5",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_rag/index.py",
+   "kind": "source",
+   "src": "zjnote/rag/index.py",
+   "src_sha256": "b975dd1f1a7503bdf419fa78c24484915483110746ef3d9007bee4a5b791227a",
+   "dst_sha256": "91613141eb9d8ac7235272f0b67ede01469a9ab216e4e1b303f496cdd8ad95a6",
+   "sha256": "91613141eb9d8ac7235272f0b67ede01469a9ab216e4e1b303f496cdd8ad95a6",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_rag/query.py",
+   "kind": "source",
+   "src": "zjnote/rag/query.py",
+   "src_sha256": "e0ec2f45474fcacc6740bf42329344b577c25e2cb429533122476b4a3e3d2f37",
+   "dst_sha256": "873e793059f99484ce27bbd10c02dac1ba95a3e269eb4159a0acd65f5344bd91",
+   "sha256": "873e793059f99484ce27bbd10c02dac1ba95a3e269eb4159a0acd65f5344bd91",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_rag/retrieve.py",
+   "kind": "source",
+   "src": "zjnote/rag/retrieve.py",
+   "src_sha256": "4b652990e7ed9869c86da99f2e71c14c5ce54a4ad8abe4983fd638f06701c131",
+   "dst_sha256": "79ddd6cdce39e30325ac07a8e96283fd8c2f52901e4ce293a04bf3f3a08ada2b",
+   "sha256": "79ddd6cdce39e30325ac07a8e96283fd8c2f52901e4ce293a04bf3f3a08ada2b",
+   "rewritten": true
+  },
+  {
+   "dst": "src/labs_rag/verify.py",
+   "kind": "source",
+   "src": "zjnote/rag/verify.py",
+   "src_sha256": "e2ec5f1f7fc76e156840052c0b4eabf299e2f87fe510e43645cbd60ea6bbc039",
+   "dst_sha256": "6e402163e74413f88db3e87c649752f345fb500e024749d8fcb3e676ed1a283a",
+   "sha256": "6e402163e74413f88db3e87c649752f345fb500e024749d8fcb3e676ed1a283a",
+   "rewritten": true
+  }
+ ]
+}
